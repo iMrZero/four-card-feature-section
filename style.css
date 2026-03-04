@@ -71,12 +71,13 @@ p {
     flex: 100%;
   }
   .cards .card {
-    flex: calc(25% - 2rem);
+    flex: 0 0 25%;
   }
   .cards .column {
-    flex: calc(25% - 2rem);
+    flex: 0 0 25%;
     display: flex;
     flex-direction: column;
+    align-items: center;
   }
 }
 .cards h1,
@@ -98,7 +99,7 @@ p {
   }
 }
 .card {
-  max-width: 450px;
+  max-width: 350px;
   width: 100%;
   aspect-ratio: 1 / 0.8;
   background: var(--white);
